@@ -1,0 +1,8 @@
+version=4
+opts="\
+  dversionmangle=s/@DEB_EXT@//, \
+  filenamemangle=s/.+\/v?(\d\S+)\.tar\.gz/lazygit-$1\.tar\.gz/, \
+  repacksuffix=+ds1, \
+  repack, compression=xz \
+" https://github.com/jesseduffield/lazygit/tags \
+  .*/v?(\d\S+)\.tar\.gz
